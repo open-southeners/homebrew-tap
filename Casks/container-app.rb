@@ -1,10 +1,10 @@
 cask "container-app" do
-  version "1.4.0"
-  sha256 "91c6e7ee6dd3c7bfe9d516a42c6f8fd662d3e49106ca42a8f2316a869938e56c"
+  version "1.5.0"
+  sha256 "72b11cc7dcc49e5e3fbfdaa797b41ee95e78d7486e3a1974da57058a2a238d44"
 
   url "https://github.com/open-southeners/ContainerApp/releases/download/#{version}/ContainerApp-#{version}.zip"
-  name "Container App"
-  desc "Native interface for Apple's container CLI"
+  name "Container"
+  desc "Menu bar app and dashboard for Apple's container"
   homepage "https://github.com/open-southeners/ContainerApp"
 
   livecheck do
@@ -17,7 +17,7 @@ cask "container-app" do
   depends_on formula: "container-compose"
   depends_on macos: :tahoe
 
-  app "ContainerApp.app"
+  app "Container.app"
 
   zap trash: [
     "~/Library/Application Support/com.opensoutheners.ContainerApp",

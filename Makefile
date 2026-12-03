@@ -26,9 +26,9 @@ help:
 		'make reinstall          Reinstall rcomp after formula changes' \
 		'make test               Run the installed rcomp formula test' \
 		'make uninstall          Uninstall rcomp' \
-		'make install-cask       Install ContainerApp from this tap' \
-		'make reinstall-cask     Reinstall ContainerApp after cask changes' \
-		'make uninstall-cask     Uninstall ContainerApp' \
+		'make install-cask       Install Container from this tap' \
+		'make reinstall-cask     Reinstall Container after cask changes' \
+		'make uninstall-cask     Uninstall Container' \
 		'' \
 		'Overrides:' \
 		'  make checksum URL=https://example.com/archive.tar.gz' \
