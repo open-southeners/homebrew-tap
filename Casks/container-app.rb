@@ -1,6 +1,6 @@
 cask "container-app" do
-  version "1.5.0"
-  sha256 "72b11cc7dcc49e5e3fbfdaa797b41ee95e78d7486e3a1974da57058a2a238d44"
+  version "1.5.1"
+  sha256 "30733285bd15b5b0ed3a851d94ef97d72920b32b6c397cef748698d670a60d9b"
 
   url "https://github.com/open-southeners/ContainerApp/releases/download/#{version}/ContainerApp-#{version}.zip"
   name "Container"
