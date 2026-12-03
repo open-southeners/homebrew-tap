@@ -49,6 +49,14 @@ packages:
     assets:
       - GLTFQuickLook.dmg
 
+  romtools:
+    repository: open-southeners/RomTools
+    file: Casks/romtools.rb
+    tag_prefix: v
+    update: cask
+    assets:
+      - RomTools.dmg
+
   rcomp-cask:
     repository: open-southeners/rcomp
     file: Casks/rcomp.rb

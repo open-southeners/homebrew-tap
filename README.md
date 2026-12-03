@@ -29,6 +29,7 @@ You can then install any available formula or cask.
 | [File Association Manager](https://github.com/open-southeners/fileassocmanager) | Manage default applications for file types | `brew install --cask file-assoc-manager` |
 | [GLTFQuickLook](https://github.com/open-southeners/GLTFQuickLook) | Quick Look previews and thumbnails for glTF and GLB files | `brew install --cask gltfquicklook` |
 | [RComp Desktop](https://github.com/open-southeners/rcomp) | Compress and extract archives on macOS and Linux | `brew install --cask rcomp` |
+| [RomTools](https://github.com/open-southeners/RomTools) | Inspect game ROMs and homebrew in Finder and Quick Look | `brew install --cask romtools` |
 
 Packages can also be installed without explicitly adding the tap:
 
@@ -40,6 +41,7 @@ brew install --cask open-southeners/tap/container-app
 brew install --cask open-southeners/tap/file-assoc-manager
 brew install --cask open-southeners/tap/gltfquicklook
 brew install --cask open-southeners/tap/rcomp
+brew install --cask open-southeners/tap/romtools
 ```
 
 ## Updating
@@ -108,6 +110,7 @@ brew audit --strict --online --cask open-southeners/tap/container-app
 brew audit --strict --online --cask open-southeners/tap/file-assoc-manager
 brew audit --strict --online --cask open-southeners/tap/gltfquicklook
 brew audit --strict --online --cask open-southeners/tap/rcomp
+brew audit --strict --online --cask open-southeners/tap/romtools
 brew test open-southeners/tap/ki
 brew test open-southeners/tap/lambdary
 brew test open-southeners/tap/rcomp
