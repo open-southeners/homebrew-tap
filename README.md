@@ -25,7 +25,7 @@ You can then install any available formula or cask.
 
 | Package | Description | Install |
 | --- | --- | --- |
-| [ContainerApp](https://github.com/open-southeners/ContainerApp) | Native macOS interface for Apple's container CLI | `brew install --cask container-app` |
+| [Container](https://github.com/open-southeners/ContainerApp) | Menu bar app and dashboard for Apple's container | `brew install --cask container-app` |
 | [File Association Manager](https://github.com/open-southeners/fileassocmanager) | Manage default applications for file types | `brew install --cask file-assoc-manager` |
 | [GLTFQuickLook](https://github.com/open-southeners/GLTFQuickLook) | Quick Look previews and thumbnails for glTF and GLB files | `brew install --cask gltfquicklook` |
 | [RComp Desktop](https://github.com/open-southeners/rcomp) | Compress and extract archives on macOS and Linux | `brew install --cask rcomp` |
