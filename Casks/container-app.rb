@@ -1,6 +1,6 @@
 cask "container-app" do
-  version "1.5.1"
-  sha256 "30733285bd15b5b0ed3a851d94ef97d72920b32b6c397cef748698d670a60d9b"
+  version "1.6.0"
+  sha256 "d84dab6e01a1be07cfffcd2dc49987246c36fc42085fb0de8b674cbe02f7d8c0"
 
   url "https://github.com/open-southeners/ContainerApp/releases/download/#{version}/ContainerApp-#{version}.zip"
   name "Container"
@@ -22,6 +22,8 @@ cask "container-app" do
   zap trash: [
     "~/Library/Application Support/com.opensoutheners.ContainerApp",
     "~/Library/Caches/com.opensoutheners.ContainerApp",
+    "~/Library/Containers/com.opensoutheners.ContainerApp.Widgets",
+    "~/Library/Group Containers/6ZKL3ZKFLP.com.opensoutheners.ContainerApp",
     "~/Library/Preferences/com.opensoutheners.ContainerApp.plist",
   ]
 end
