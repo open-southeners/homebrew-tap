@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   update:
-    runs-on: macos-15
+    runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
       REQUESTED_PACKAGE: ${{ inputs.package || github.event.client_payload.package || '' }}
@@ -60,8 +60,16 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Set up Homebrew
+        if: steps.changes.outputs.changed == 'true'
+        uses: Homebrew/actions/setup-homebrew@main
+
       - name: Validate changes
         if: steps.changes.outputs.changed == 'true'
+        # Linux runners are picked up at once; macOS ones can wait for minutes or not
+        # come at all. Casks and the macOS-only `ki` formula only load as on macOS.
+        env:
+          HOMEBREW_SIMULATE_MACOS_ON_LINUX: "1"
         run: |
           brew style Formula Casks
           brew tap open-southeners/tap "$GITHUB_WORKSPACE"
