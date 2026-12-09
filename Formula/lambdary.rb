@@ -10,25 +10,25 @@ class Lambdary < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/open-southeners/lambdary/releases/download/1.1.0/lambdary_1.1.0_darwin_amd64.tar.gz"
-      sha256 "92c08a41b1f1ea7dcc662da897dd60b53f1db9d860dd0eda330b5c37c5d81a5e"
+      url "https://github.com/open-southeners/lambdary/releases/download/1.3.0/lambdary_1.3.0_darwin_amd64.tar.gz"
+      sha256 "2dfd37468dab8752005c8379c86654f33ae37ddf317a30e3f1a097558dc7269d"
     end
 
     on_arm do
-      url "https://github.com/open-southeners/lambdary/releases/download/1.1.0/lambdary_1.1.0_darwin_arm64.tar.gz"
-      sha256 "424d257bb27b1497d3103b15b17b476dc9495669865204fa9ca2eaf4f9a4722b"
+      url "https://github.com/open-southeners/lambdary/releases/download/1.3.0/lambdary_1.3.0_darwin_arm64.tar.gz"
+      sha256 "1e1790c0d3be794c85b30c177cf05fb50b906d8c909423d826df519ffa4e2ede"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/open-southeners/lambdary/releases/download/1.1.0/lambdary_1.1.0_linux_amd64.tar.gz"
-      sha256 "082cb50bd3e857b599be7a17e356eadaeac9c123ee585f85dc4e18ceca23c99a"
+      url "https://github.com/open-southeners/lambdary/releases/download/1.3.0/lambdary_1.3.0_linux_amd64.tar.gz"
+      sha256 "7ee7cd1a822bb9b5c1a387316c848e2c812e222b9df2161876695f478f4a2f83"
     end
 
     on_arm do
-      url "https://github.com/open-southeners/lambdary/releases/download/1.1.0/lambdary_1.1.0_linux_arm64.tar.gz"
-      sha256 "4d6133b02a85adc5e3d68aaef9697436190d25a1cb9597a1388ab0c7cba52548"
+      url "https://github.com/open-southeners/lambdary/releases/download/1.3.0/lambdary_1.3.0_linux_arm64.tar.gz"
+      sha256 "577fcaa91e6f50da4b264d0a6581ca20e7ba0baa055608f0b177aa58c64d3cae"
     end
   end
 

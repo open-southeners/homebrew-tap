@@ -1,10 +1,10 @@
 cask "rcomp" do
   os macos: "macos-universal.dmg", linux: "linux-x86_64.AppImage"
 
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
-    sha256 "db03176756a4766faa9cc593be47349604ee5f3d14bf2b49a61a9020c24c8432"
+    sha256 "370dc6eafce414856a8c31f2986dbe75ce9451a1b1ae1cc588e719496008781f"
   end
   on_macos do
     app "Rcomp.app"
@@ -16,7 +16,7 @@ cask "rcomp" do
     ]
   end
   on_linux do
-    sha256 x86_64_linux: "1c3e79cb966fb8c2da10aed953d8cfdfded13e50e522715037a7887ef6f3de18"
+    sha256 x86_64_linux: "2f330246f11f35b8bb5748f0d827876c646697ca71358a0cec32f6e6329e5259"
   end
   on_linux do
     depends_on arch: :x86_64
