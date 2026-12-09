@@ -30,6 +30,7 @@ You can then install any available formula or cask.
 | [GLTFQuickLook](https://github.com/open-southeners/GLTFQuickLook) | Quick Look previews and thumbnails for glTF and GLB files | `brew install --cask gltfquicklook` |
 | [RComp Desktop](https://github.com/open-southeners/rcomp) | Compress and extract archives on macOS and Linux | `brew install --cask rcomp` |
 | [RomTools](https://github.com/open-southeners/RomTools) | Inspect game ROMs and homebrew in Finder and Quick Look | `brew install --cask romtools` |
+| [VolumeCleaner](https://github.com/open-southeners/VolumeCleaner) | See what fills your disks and clean the caches developer tools leave behind | `brew install --cask volume-cleaner` |
 
 Packages can also be installed without explicitly adding the tap:
 
@@ -42,6 +43,7 @@ brew install --cask open-southeners/tap/file-assoc-manager
 brew install --cask open-southeners/tap/gltfquicklook
 brew install --cask open-southeners/tap/rcomp
 brew install --cask open-southeners/tap/romtools
+brew install --cask open-southeners/tap/volume-cleaner
 ```
 
 ## Updating
