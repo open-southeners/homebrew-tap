@@ -84,8 +84,11 @@ jobs:
           git fetch origin "$branch:refs/remotes/origin/$branch" || true
           git push --force-with-lease origin "HEAD:$branch"
 
-          if gh pr view "$branch" >/dev/null 2>&1; then
-            gh pr edit "$branch" \
+          # Only an open pull request can take the update: `gh pr view <branch>` also
+          # finds the merged one from the last update, and editing that opens nothing.
+          open_pr="$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')"
+          if [[ -n "$open_pr" ]]; then
+            gh pr edit "$open_pr" \
               --title "chore: update Homebrew packages" \
               --body "Automated version, release URL, and SHA-256 updates."
           else
