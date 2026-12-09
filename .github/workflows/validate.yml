@@ -12,10 +12,12 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-
+      # First: it links the workspace in as the open-southeners/tap tap and resets it to
+      # the triggering commit, so the checkout (and any changes) must come after it.
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@main
+        uses: Homebrew/actions/setup-homebrew@8f7ee6bcc045d8ec1a9177445a0ace186f166508 # main as of 2026-12-09
+
+      - uses: actions/checkout@v7
 
       - name: Validate updater configuration
         run: |
@@ -29,7 +31,6 @@ jobs:
           HOMEBREW_SIMULATE_MACOS_ON_LINUX: "1"
         run: |
           brew style Formula Casks
-          brew tap open-southeners/tap "$GITHUB_WORKSPACE"
           brew trust --tap open-southeners/tap
           brew audit --strict --formula open-southeners/tap/ki open-southeners/tap/lambdary open-southeners/tap/rcomp
           brew audit --strict --cask open-southeners/tap/container-app open-southeners/tap/file-assoc-manager open-southeners/tap/gltfquicklook open-southeners/tap/rcomp open-southeners/tap/romtools open-southeners/tap/volume-cleaner
