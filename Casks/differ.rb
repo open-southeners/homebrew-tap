@@ -5,7 +5,7 @@ cask "differ" do
   url "https://github.com/open-southeners/differ/releases/download/#{version}/Differ-#{version}.zip"
   name "Differ"
   desc "Diff viewer for text, images, PDFs, folders and git revisions"
-  homepage "https://getdiffer.app"
+  homepage "https://getdiffer.app/"
 
   livecheck do
     url :url
