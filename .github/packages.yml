@@ -55,7 +55,7 @@ packages:
     tag_prefix: ""
     update: cask
     assets:
-      - FileAssocManager.app.zip
+      - FileAssocManager-{version}.zip
 
   gltfquicklook:
     repository: open-southeners/GLTFQuickLook
@@ -63,7 +63,7 @@ packages:
     tag_prefix: ""
     update: cask
     assets:
-      - GLTFQuickLook.dmg
+      - GLTFQuickLook-{version}.dmg
 
   romtools:
     repository: open-southeners/RomTools
