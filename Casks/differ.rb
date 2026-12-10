@@ -1,6 +1,6 @@
 cask "differ" do
-  version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.0.0"
+  sha256 "eb0a3b4e876b09ccea7c641b49a64ae8b69aa80de6cccd8c01f5268b76488921"
 
   url "https://github.com/open-southeners/differ/releases/download/#{version}/Differ-#{version}.zip"
   name "Differ"
