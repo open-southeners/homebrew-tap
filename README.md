@@ -26,6 +26,7 @@ You can then install any available formula or cask.
 | Package | Description | Install |
 | --- | --- | --- |
 | [Container](https://github.com/open-southeners/ContainerApp) | Menu bar app and dashboard for Apple's container | `brew install --cask container-app` |
+| [Differ](https://github.com/open-southeners/differ) | Diff viewer for text, images, PDFs, folders and git revisions | `brew install --cask differ` |
 | [File Association Manager](https://github.com/open-southeners/fileassocmanager) | Manage default applications for file types | `brew install --cask file-assoc-manager` |
 | [GLTFQuickLook](https://github.com/open-southeners/GLTFQuickLook) | Quick Look previews and thumbnails for glTF and GLB files | `brew install --cask gltfquicklook` |
 | [RComp Desktop](https://github.com/open-southeners/rcomp) | Compress and extract archives on macOS and Linux | `brew install --cask rcomp` |
@@ -39,6 +40,7 @@ brew install open-southeners/tap/ki
 brew install open-southeners/tap/lambdary
 brew install open-southeners/tap/rcomp
 brew install --cask open-southeners/tap/container-app
+brew install --cask open-southeners/tap/differ
 brew install --cask open-southeners/tap/file-assoc-manager
 brew install --cask open-southeners/tap/gltfquicklook
 brew install --cask open-southeners/tap/rcomp

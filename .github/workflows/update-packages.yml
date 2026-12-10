@@ -75,7 +75,7 @@ jobs:
           brew style Formula Casks
           brew trust --tap open-southeners/tap
           brew audit --strict --formula open-southeners/tap/ki open-southeners/tap/lambdary open-southeners/tap/rcomp
-          brew audit --strict --cask open-southeners/tap/container-app open-southeners/tap/file-assoc-manager open-southeners/tap/gltfquicklook open-southeners/tap/rcomp open-southeners/tap/romtools open-southeners/tap/volume-cleaner
+          brew audit --strict --cask open-southeners/tap/container-app open-southeners/tap/differ open-southeners/tap/file-assoc-manager open-southeners/tap/gltfquicklook open-southeners/tap/rcomp open-southeners/tap/romtools open-southeners/tap/volume-cleaner
 
       - name: Create or refresh update pull request
         if: steps.changes.outputs.changed == 'true'

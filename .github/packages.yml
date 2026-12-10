@@ -41,6 +41,14 @@ packages:
     assets:
       - VolumeCleaner-{version}.zip
 
+  differ:
+    repository: open-southeners/differ
+    file: Casks/differ.rb
+    tag_prefix: ""
+    update: cask
+    assets:
+      - Differ-{version}.zip
+
   file-assoc-manager:
     repository: open-southeners/fileassocmanager
     file: Casks/file-assoc-manager.rb
