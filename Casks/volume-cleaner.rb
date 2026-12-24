@@ -1,6 +1,6 @@
 cask "volume-cleaner" do
-  version "0.1.0"
-  sha256 "2632ec3a07e4dda7d567f398ebe5f1453bab52ca38bd41449122e4e3b2214249"
+  version "0.2.0"
+  sha256 "2df04382189728a4c6d21008ff6f3da7df0c0f8b88a0b377a79b2c6fdf88a018"
 
   url "https://github.com/open-southeners/VolumeCleaner/releases/download/#{version}/VolumeCleaner-#{version}.zip"
   name "VolumeCleaner"
