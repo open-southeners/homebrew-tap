@@ -12,13 +12,13 @@ class Ki < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/open-southeners/ki/releases/download/v1.1.0/ki_1.1.0_darwin_amd64.tar.gz"
-      sha256 "6b9a6873c9faa3ad8decbc1b0a86606ab22dafcd6336a89f6700e611d0258d5f"
+      url "https://github.com/open-southeners/ki/releases/download/v1.2.0/ki_1.2.0_darwin_amd64.tar.gz"
+      sha256 "0c2d7894df94837db279cfb293b3252ddd4b46156d1d666367b24c5a6495f1b6"
     end
 
     on_arm do
-      url "https://github.com/open-southeners/ki/releases/download/v1.1.0/ki_1.1.0_darwin_arm64.tar.gz"
-      sha256 "13b8cc95a31427a8e71eb8f2fafff44a8511aabd07906140a6f282b6dbef979e"
+      url "https://github.com/open-southeners/ki/releases/download/v1.2.0/ki_1.2.0_darwin_arm64.tar.gz"
+      sha256 "109fc04941a8ee00b4e22fa3df994a2d00ea4de8779e3f2ecffd0f8700618484"
     end
   end
 
